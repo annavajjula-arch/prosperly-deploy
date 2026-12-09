@@ -128,7 +128,7 @@
   .block h2{margin:0 0 8px !important;font-size:17px !important;}
   .block p{margin:0;}
   .soon{color:var(--muted);font-style:italic;}
-  .quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:8px;}
+  .quotes{display:grid;grid-template-columns:1fr;gap:16px;margin-top:8px;max-width:760px;}
   .quote{background:var(--surface);border:1px solid var(--hair);border-radius:14px;padding:22px;}
   .quote blockquote{margin:0 0 14px;font-size:15px;line-height:1.65;color:#e5e5e7;}
   .quote .who{font-size:13px;color:var(--muted);}
@@ -179,19 +179,14 @@
   <h1 style="margin-top:18px;">Testimonials</h1>
   <p class="subtitle">What investors say about working with Prosperly.</p>
 
-  <div class="empty">
-    <h2>Client stories are coming soon</h2>
-    <p class="soon">We'll share feedback from the investors we work with here.</p>
-  </div>
-
-  <!-- WHEN YOU HAVE APPROVED QUOTES: delete the .empty block above and use this pattern.
   <div class="quotes">
     <div class="quote">
-      <blockquote>"Quote text here."</blockquote>
-      <div class="who">Name, City</div>
+      <blockquote>Prosperly Ventures LLP &amp; Srirangarajan give great value and return on investment by helping us with our portfolio growth and giving timely advice and ideas. They also provide valuable day handholding and support to iron out administrative requirements of investment firms. Every aspect of portfolio management and growth is very thoroughly looked after and sorted out meticulously step by step with complete transparency and regular updates. The attention paid to downside protection is also very valuable to us for securing our retirement corpus. The care extends to providing transmission of parental investments seamlessly when they passed away. We have received good advice on wills and asset transfer planning from him. A trusted and sincere man with a personal touch putting in hard work to improve our net worth is a great asset that Prosperly Ventures LLP has started with and we are very comfortable in continuing our investment journey with Srirangarajan and Prosperly Ventures LLP.</blockquote>
+      <div class="who"><strong style="color:var(--text);">Dr Girish Kumar &amp; Dr Vijayalakshmi</strong><br>February 12th, 2026</div>
     </div>
   </div>
-  -->
+
+  <!-- TO ADD MORE: copy the .quote block above inside .quotes and replace the text and name. -->
 </div>
 <footer>
   <div>© 2026 Prosperly Ventures LLP · AMFI Registered Mutual Fund Distributor · ARN-366669</div>
