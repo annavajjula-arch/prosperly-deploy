@@ -100,6 +100,24 @@
   }
   nav{padding-left:24px;padding-right:24px;}
 </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B1PVF39VCT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B1PVF39VCT');
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href*="prosperly.themfbox.com"]');
+    if(!a) return;
+    var signup = /\/signup/.test(a.getAttribute('href'));
+    gtag('event', signup ? 'signup_click' : 'login_click', {
+      link_text: (a.textContent || '').trim(),
+      page_path: location.pathname,
+      transport_type: 'beacon'
+    });
+  });
+</script>
 </head>
 <body>
 
@@ -144,7 +162,7 @@
 <div class="wrap content">
   <a href="index.html" class="back-link">&larr; Back to home</a>
   <h1 style="margin-top:18px;">Privacy Policy</h1>
-  <p class="updated">Last updated: September 2026</p>
+  <p class="updated">Last updated: December 2026</p>
 
   <p>Prosperly Ventures LLP ("Prosperly," "we," "us," or "our") provides wealth management and financial planning tools for investors. This policy explains what information we collect, how we use it, and the choices you have.</p>
 
@@ -167,19 +185,22 @@
   <h2>3. How we share information</h2>
   <p>We do not sell your personal or financial information. We may share data with service providers who help us operate Prosperly (such as hosting and data infrastructure providers), and where required by law or regulation.</p>
 
-  <h2>4. Data security</h2>
+  <h2>4. Analytics and cookies</h2>
+  <p>We use Google Analytics to understand how visitors use our website, such as which pages are viewed, how visitors find us, and which buttons (for example Log in and Sign up) are clicked. Google Analytics uses cookies and similar technologies and collects information such as your approximate location, device and browser type, and pages visited. This data is used in aggregate to improve our website and is not used to identify you personally. You can block or delete cookies in your browser settings, or install Google's <a class="inline" href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Analytics opt-out browser add-on</a>.</p>
+
+  <h2>5. Data security</h2>
   <p>We use reasonable administrative, technical, and physical safeguards to protect your information. No method of transmission or storage is completely secure, and we encourage you to use a strong, unique password for your account.</p>
 
-  <h2>5. Your choices</h2>
+  <h2>6. Your choices</h2>
   <p>You can request access to, correction of, or deletion of your personal information by contacting us at <a class="inline" href="mailto:support@prosperlyventures.com">support@prosperlyventures.com</a>.</p>
 
-  <h2>6. Regulatory disclosure</h2>
+  <h2>7. Regulatory disclosure</h2>
   <p>Prosperly is an AMFI Registered Mutual Fund Distributor (ARN-366669). Information collected in connection with mutual fund distribution activities is handled in accordance with applicable SEBI and AMFI regulations.</p>
 
-  <h2>7. Changes to this policy</h2>
+  <h2>8. Changes to this policy</h2>
   <p>We may update this policy from time to time. Material changes will be reflected by an updated "Last updated" date above.</p>
 
-  <h2>8. Contact us</h2>
+  <h2>9. Contact us</h2>
   <p>Questions about this policy or your data can be sent to <a class="inline" href="mailto:support@prosperlyventures.com">support@prosperlyventures.com</a>, or visit our <a class="inline" href="contact.html">Contact Us</a> page.</p>
 </div>
 

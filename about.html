@@ -144,6 +144,24 @@
   .motto{margin-top:36px;text-align:center;letter-spacing:3px;font-size:15px !important;color:var(--green) !important;}
   .motto em{color:var(--green);}
 </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B1PVF39VCT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B1PVF39VCT');
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href*="prosperly.themfbox.com"]');
+    if(!a) return;
+    var signup = /\/signup/.test(a.getAttribute('href'));
+    gtag('event', signup ? 'signup_click' : 'login_click', {
+      link_text: (a.textContent || '').trim(),
+      page_path: location.pathname,
+      transport_type: 'beacon'
+    });
+  });
+</script>
 </head>
 <body>
 
